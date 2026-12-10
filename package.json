@@ -19,6 +19,6 @@
   "homepage": "https://github.com/karlkarimoisa/mongodb-playlist#readme",
   "dependencies": {
     "mocha": "^7.1.2",
-    "mongoose": "^5.9.10"
+    "mongoose": "^6.13.14"
   }
 }
